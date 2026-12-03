@@ -9,7 +9,7 @@ version = "0.1.0"
 description = "Control and integration software for the Bonn shutter mechanism using Python, C, and C++."
 readme = "README.md"
 
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 
 authors = [
     { name="Elijah Anakalea-Buckley", email="elijahab@caltech.edu" },
@@ -36,7 +36,7 @@ classifiers = [
 
 dependencies = [
   # Required for the Python control layer
-  "hardware_device_base@git+https://github.com/COO-Utilities/hardware_device_base@v1.0.1",
+  "hardware_device_base@git+https://github.com/COO-Utilities/hardware_device_base@v1.0.2",
   "pyserial"
 ]
 

@@ -27,7 +27,7 @@ Typical components in this repository include:
 
 ## Requirements
 
-- Python 3.8+  
+- Python 3.10+  
 - C/C++ compiler
 - Additional dependencies may be required depending on the target hardware interface  
 
