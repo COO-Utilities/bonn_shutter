@@ -1,11 +1,12 @@
 [build-system]
-requires = ["setuptools>=42", "wheel"]
+requires = ["setuptools>=64", "wheel", "setuptools-scm>=8"]
 build-backend = "setuptools.build_meta"
 
 
 [project]
 name = "bonn-shutter"
-version = "0.1.0"
+# Version is taken from the latest git tag (e.g. v1.0.0) by setuptools-scm.
+dynamic = ["version"]
 description = "Control and integration software for the Bonn shutter mechanism using Python, C, and C++."
 readme = "README.md"
 
@@ -56,3 +57,6 @@ dev = [
 [tool.pytest.ini_options]
 pythonpath = ["python"]
 testpaths = ["tests"]
+
+[tool.setuptools_scm]
+# Empty section enables setuptools-scm; the version comes from git tags.
