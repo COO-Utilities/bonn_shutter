@@ -1,5 +1,7 @@
 # Bonn Shutter Control
 
+[![TeamCity](https://img.shields.io/github/checks-status/COO-Utilities/bonn_shutter/main?label=TeamCity)](http://plum.caltech.edu:8112/buildConfiguration/CooUtilities_bonn_shutter) [![version](https://img.shields.io/github/v/tag/COO-Utilities/bonn_shutter?sort=semver&label=version)](https://github.com/COO-Utilities/bonn_shutter/tags) ![python](https://img.shields.io/badge/python-%E2%89%A53.10-blue) <!-- teamcity-status -->
+
 Control and integration software for the **Bonn shutter mechanism** using **Python, C, and C++**.
 
 This repository provides a multi-language control stack for operating a hardware shutter system, supporting integration into larger instrument or data acquisition workflows. The project is designed to combine:
